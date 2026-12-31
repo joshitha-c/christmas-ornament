@@ -103,9 +103,9 @@ this is a smart wireless Christmas ornament system designed to control and synch
 | LP-503562 LiPo battery 3.7V 1200mAh | 6 | 5.8900 | 35.34 | [link](https://www.berrybase.de/en/lp-503562-lithium-polymer-lipo-battery-3.7v-1200mah-with-2-pin-jst-connector) | BerryBase |
 | Controller PCB 4-layer 96x99mm green gold plated | 5 | 5.1400 | 25.70 | [link](https://cart.jlcpcb.com/quote) | JLCPCB |
 | Ornament PCB 4-layer 88x99mm red gold plated | 10 | 3.7600 | 37.60 | [link](https://cart.jlcpcb.com/quote) | JLCPCB |
-| Controller assembly, 2 boards minimum, estimate | 1 | 38.8300 | 38.83 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
-| Ornament assembly, 6 boards, estimate | 1 | 47.3500 | 47.35 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
-| Part loading fee for 60 part types, estimate | 60 | 1.5300 | 91.80 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
+| Controller assembly, 2 boards minimum | 1 | 38.8300 | 38.83 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
+| Ornament assembly, 6 boards | 1 | 47.3500 | 47.35 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
+| Part loading fee for 60 part types | 60 | 1.5300 | 91.80 | [link](https://jlcpcb.com/help/article/pcb-assembly-price) | JLCPCB |
 | | | **TOTAL** | **352.25** | | |
 # Schematic
 <img width="755" height="657" alt="image" src="https://github.com/user-attachments/assets/ac37ff81-264f-4bda-97d7-19c12d9176fd" />
